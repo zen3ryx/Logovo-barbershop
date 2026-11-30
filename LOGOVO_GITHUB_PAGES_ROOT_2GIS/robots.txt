@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zen3ryx.github.io/Logovo-barbershop/sitemap.xml
